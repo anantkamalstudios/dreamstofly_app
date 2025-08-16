@@ -78,6 +78,10 @@ flutter:
     - assets/mba.webp
     - assets/mbbs.webp
     - assets/llb.webp
+    - assets/mba10.webp
+    - assets/neet.webp
+    - assets/techfest.webp
+    - assets/manage_reviews.webp
 
 
   fonts:

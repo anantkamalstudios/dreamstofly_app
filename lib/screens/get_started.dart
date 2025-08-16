@@ -1,4 +1,3 @@
-import 'package:dreams_to_fly/screens/phonenumber.dart';
 import 'package:flutter/material.dart';
 
 import 'home.dart';
@@ -86,7 +85,7 @@ class GetStartedScreen extends StatelessWidget {
                         // Navigate to the next screen
                         Navigator.push(
                           context,
-                          MaterialPageRoute(builder: (context) =>  HomeScreen()),
+                          MaterialPageRoute(builder: (context) =>  HomeContent()),
                         );
 
                       },
